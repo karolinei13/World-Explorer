@@ -1,0 +1,69 @@
+.main{
+    border-bottom: 2px solid rgb(223, 231, 248); 
+}
+
+.flcards{
+    display: flex;
+    gap: 70px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.flip-card{
+    width: 250px;
+    height: 320px;
+    perspective: 100%;
+}
+
+.flip-card-inner{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner{
+    transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    border-radius: 20px;
+    backface-visibility: hidden;
+    overflow: hidden;
+}
+
+.flip-card-back img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.flip-card-front{
+    background-color: #407bb0;
+    color: #ffffff;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.facts{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.content h2{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-bottom: 40px;
+    font-size: 40px;
+}
